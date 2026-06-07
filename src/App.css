@@ -1,0 +1,50 @@
+.app {
+  background: #3b1f6e;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+}
+
+.logo {
+  background: #7c3aed;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-link {
+  color: #c4b5fd;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 7px 20px;
+  border-radius: 8px;
+  border: 1.5px solid #7c5cbf;
+  background: transparent;
+  text-decoration: none;
+  transition: all 0.18s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #fff;
+  background: #5b21b6;
+  border-color: #a78bfa;
+}
+
+.content {
+  padding: 24px 32px;
+}
